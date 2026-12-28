@@ -1,0 +1,14 @@
+{
+  "name": "especulacao-acoes",
+  "description": "Skill de especulação em ações, em português",
+  "owner": {
+    "name": "thiagopconsultoria-netizen"
+  },
+  "plugins": [
+    {
+      "name": "especulacao-acoes",
+      "source": "./",
+      "description": "Testa ideias de especulação em ações, calcula tamanho de posição e risco, e diz se um resultado foi habilidade ou sorte. Em português. Não envia ordens."
+    }
+  ]
+}

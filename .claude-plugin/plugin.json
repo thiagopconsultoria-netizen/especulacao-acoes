@@ -1,0 +1,17 @@
+{
+  "name": "especulacao-acoes",
+  "version": "1.1.0",
+  "description": "Testa ideias de especulação em ações, calcula tamanho de posição e risco, e diz se um resultado foi habilidade ou sorte. Em português. Não envia ordens.",
+  "author": {
+    "name": "thiagopconsultoria-netizen"
+  },
+  "repository": "https://github.com/thiagopconsultoria-netizen/especulacao-acoes",
+  "license": "MIT",
+  "keywords": [
+    "acoes",
+    "bolsa",
+    "backtest",
+    "risco",
+    "b3"
+  ]
+}
